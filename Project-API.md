@@ -1,1 +1,1 @@
-https://app.getpostman.com/join-team?invite_code=5ee8f588b2d956a7ce7871ec6ee9b09e8aedbbd99d02e6b153cd9f5a868cfa60&target_code=af8c9ca5aef1f1f26520bff09f1d20a7
+https://documenter.getpostman.com/view/48702390/2sB3QDwtEA
