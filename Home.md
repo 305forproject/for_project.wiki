@@ -14,7 +14,7 @@
 - 예약 및 결제 자동화: 실시간 좌석/정원 체크, 예약 확정, 취소/환불 정책 반영, 결제 연동.  
 
 ### 기술 스택
-- Backend: Java, JSP/Servlet 기반 웹 애플리케이션.  
+- Backend: Java, JSP/Servletn, JavaScript 기반 웹 애플리케이션.  
 - External API: Kakao Map(지도/위치 검색), Toss 결제(결제/정산).  
 
 ### 시스템 개요
